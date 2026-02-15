@@ -12,10 +12,13 @@
 	transform: translate(0);
 }
 
+// Добавляем интервалы между элементами формы
+
 .form {
 	display: flex;
 	flex-shrink: 0;
 	flex-direction: column;
+	gap: 50px;
 	box-sizing: border-box;
 	width: 616px;
 	height: auto;
